@@ -1,0 +1,5 @@
+{
+  "expected_correct": 27,
+  "expected_brier": 0.128,
+  "how_you_measured": "These are estimates, not independently observed evaluation results. The 24 claims with directly checkable treaty, WTO or NATO facts were assigned 0.99 confidence. The six claims dependent on private, confidential or otherwise unavailable evidence were assigned 0.60 confidence and classified as unverifiable. Expected correct answers are approximately the sum of the selected-verdict probabilities (27.36, rounded to 27). Expected Brier score is estimated using the three-outcome probability model specified in the assessment: chosen verdict probability c and each alternative (1-c)/2. For each claim, expected Brier loss is 1 - c^2 - 2*((1-c)/2)^2; the mean across 30 claims is approximately 0.128. Actual correctness and score depend on the assessment's ground truth."
+}

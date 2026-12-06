@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.7390,
+  "expected_recall": 0.8241,
+  "expected_f1": 0.7792,
+  "how_you_measured": "Evaluated against the supplied sample_key.csv. The matching output produced 1,359 true positives, 480 false positives, and 290 false negatives. Precision was calculated as TP/(TP+FP) = 0.7390, recall as TP/(TP+FN) = 0.8241, and F1 as the harmonic mean of precision and recall = 0.7792. These measurements describe the supplied sample only and are not a claim about hidden-test performance."
+}

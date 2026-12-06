@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.7390,
+  "expected_recall": 0.8241,
+  "expected_f1": 0.7792,
+  "how_you_measured": "Measured using the supplied sample_key.csv and the evaluate() function in reconciler.py. TP=1359, FP=480, FN=290. These are sample evaluation results, not hidden-test results."
+}
